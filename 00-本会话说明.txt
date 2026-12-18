@@ -1,0 +1,53 @@
+﻿========================================================================
+会话 04：查询City Of Men季数与总
+========================================================================
+会话ID（Marvis内部）: 3773402934534896994ceb7b9972fba7
+会话创建时间(UTC)     : 
+原路径(删除前)        : C:\Users\Windows11\AppData\Roaming\Tencent\Marvis\User\oAN1i2Q0h0fNF3iHdqyaI3JG0Yvc\workspace\conv_3773402934534896994ceb7b9972fba7\output
+本文件夹              : 04_查询City Of Men季数与总
+产物统计              : 82 个文件 / 26.2 MB（26.16 MB）
+备份生成时间          : 2026-12-19 03:36:41   由 豆包 自动提取
+
+------------------------------------------------------------------------
+一、这条会话你问过什么（按时间顺序，长文本已截断）
+------------------------------------------------------------------------
+  （数据库内未检索到该会话的提问记录）
+
+------------------------------------------------------------------------
+二、本文件夹里的一级内容（打开对应文件即可脱离 Marvis 查看）
+------------------------------------------------------------------------
+  [文件] AU_Madman_CityOfMen_release_date_2006-02-15.md    (7.8 KB)
+  [文件] Australia_Madman_9322225034075_corroboration_20261126.md    (13.1 KB)
+  [文件] Australia_Madman_9322225034075_release_date_evidence.md    (4.4 KB)
+  [文件] Benelux_MovieAffairs_verify_20261127.md    (11.6 KB)
+  [文件] Brazil_S4_forum_orkut_blog_search_log.md    (9.8 KB)
+  [文件] Brazil_SomLivre_S1-S4_backcover_duracao_evidence.md    (4.9 KB)
+  [文件] Brazil_SomLivre_S4_DVD_evidence.md    (2.4 KB)
+  [文件] Brazil_SomLivre_recheck_20261126.md    (15.6 KB)
+  [文件] Brazil_SomLivre_recheck_20261127.md    (7.2 KB)
+  [文件] Cidade_dos_Homens_DVD_report.md    (11.7 KB)
+  [文件] Cidade_dos_Homens_DVD_report_v3.md    (11.4 KB)
+  [文件] Cidade_dos_Homens_DVD_report_v4.md    (87.9 KB)
+  [文件] Cidade_dos_Homens_DVD_report_v5.md    (118.3 KB)
+  [文件] Cidade_dos_Homens_DVD_report_v6.md    (135.5 KB)
+  [文件] Cidade_dos_Homens_DVD_report_v7.html    (6.1 MB)
+  [文件] Cidade_dos_Homens_DVD_report_v7.md    (152.8 KB)
+  [文件] Cidade_dos_Homens_DVD_supplement.md    (5.8 KB)
+  [文件] Cidade_dos_Homens_DVD_supplement_round2.md    (2.5 KB)
+  [文件] DACH_Ascot_EAN_verify_20261127.md    (16.0 KB)
+  [文件] DACH_Benelux_City_of_Men_DVD_recheck_20261126.md    (8.4 KB)
+  [文件] English_AU_verify_20261127.md    (26.3 KB)
+  [文件] English_Zone_City_of_Men_DVD_recheck_20261126.md    (14.4 KB)
+  [文件] France_Cite_des_hommes_DVD_recheck_20261126.md    (16.5 KB)
+  [文件] France_MK2_dates_evidence_log.md    (7.3 KB)
+  [文件] France_MK2_final_verify_20261127.md    (17.8 KB)
+  [文件] UK_Optimum_5060034571308_runtime_evidence.md    (3.1 KB)
+  [文件夹] dvd_covers    (56 个文件, 19.4 MB)
+
+------------------------------------------------------------------------
+三、查看提示
+------------------------------------------------------------------------
+  · 本会话含 .html 成品：直接双击用浏览器打开。若 html 依赖同目录下的
+    img/ media/ assets/ 等子文件夹，请整体保留本文件夹，不要只拷 html。
+  · 完整文件清单见同目录 _文件清单.csv（逐文件大小与修改时间）。
+  · 全库校验值见上一级 99-全量文件清单-SHA256.csv。
